@@ -1,0 +1,14 @@
+{
+  "name": "aspivix",
+  "owner": {
+    "name": "Aspivix"
+  },
+  "plugins": [
+    {
+      "name": "aspivix-lead-triage",
+      "source": "./",
+      "description": "Qualification des leads entrants Aspivix dans Odoo.",
+      "version": "0.1.0"
+    }
+  ]
+}

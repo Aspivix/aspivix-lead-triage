@@ -1,0 +1,9 @@
+{
+  "name": "aspivix-lead-triage",
+  "version": "0.1.0",
+  "description": "Qualification des leads entrants Aspivix dans Odoo : classement, recherche de doublons, enrichissement public, proposition de conversion en opportunité.",
+  "author": {
+    "name": "Aspivix"
+  },
+  "license": "UNLICENSED"
+}
